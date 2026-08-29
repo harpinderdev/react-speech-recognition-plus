@@ -1,0 +1,9 @@
+# `files` in package.json is authoritative; this exists for older tooling.
+src
+tests
+e2e
+examples
+docs
+coverage
+playwright-report
+test-results
